@@ -1,44 +1,40 @@
 # موقع مركز طفلك للتخاطب والتأهيل
 
-موقع تعريفي بصفحة واحدة (عربي RTL) لمركز طفلك للتخاطب والتأهيل وتنمية المهارات.
+الموقع التعريفي لمركز طفلك للتخاطب والتأهيل وتنمية المهارات — صفحة واحدة عربي RTL، منشورة على GitHub Pages.
+
+**الموقع:** https://tiflak.github.io/
 
 ## الملفات
 
 ```
-index.html          الصفحة كاملة (HTML واحد)
-assets/style.css    التنسيقات
-assets/fonts/       خط Tajawal (woff2، مستضاف محليًا)
-assets/hero.webp    صورة الهيرو
-assets/play.webp    صورة قسم "دعم يناسب احتياج طفلك"
-assets/about.webp   صورة قسم "عن المركز"
-assets/hero.jpg     صورة المشاركة في واتساب/السوشيال (og:image)
-assets/favicon.svg  أيقونة الموقع
+index.html                 الصفحة كاملة
+assets/style.css           التنسيقات
+assets/fonts/              خط Tajawal (woff2، مستضاف محليًا)
+assets/logo-icon.png       شعار المركز (الرمز) — الهيدر والأيقونة
+assets/logo-full.png       الشعار الكامل — الفوتر
+assets/tiflak-favicon-*.png  أيقونة الموقع
+assets/hero.webp           صورة الهيرو
+assets/play.webp           صورة قسم "دعم يناسب احتياج طفلك"
+assets/about.webp          صورة قسم "عن المركز"
+assets/hero.jpg            صورة المشاركة (og:image)
 ```
 
-لا يحتاج الموقع أي بناء أو مكتبات: HTML + CSS + سكربت صغير لشريط واتساب في الموبايل.
-
-## النشر على GitHub Pages
-
-1. أنشئ مستودعًا جديدًا على GitHub (Public، مثال: `tiflak-site`).
-2. من مجلد الموقع:
-
-```bash
-git init
-git add .
-git commit -m "موقع مركز طفلك للتخاطب والتأهيل"
-git branch -M main
-git remote add origin https://github.com/<USERNAME>/tiflak-site.git
-git push -u origin main
-```
-
-3. من صفحة المستودع: Settings ← Pages ← Source: `Deploy from a branch` ← Branch: `main` / `root` ← Save.
-4. بعد دقيقة إلى دقيقتين يصبح الموقع على:
-   `https://<USERNAME>.github.io/tiflak-site/`
+لا يحتاج الموقع أي بناء أو مكتبات خارجية: HTML + CSS + سكربت صغير لشريط واتساب في الموبايل.
 
 ## تعديل المحتوى
 
 كل النصوص داخل `index.html`. رقم الواتساب مكرر في عدة روابط بالشكل
 `https://wa.me/966570246230` — عند تغييره يُستبدل في كل المواضع.
+
+لنشر تعديل: عدّل الملف ثم
+
+```bash
+git add -A
+git commit -m "تحديث المحتوى"
+git push
+```
+
+ويظهر التحديث على الموقع بعد دقيقة تقريبًا.
 
 ## ملاحظة
 
